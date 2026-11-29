@@ -6,7 +6,7 @@ const WHATSAPP_NUMBER = "16164032081"; // international format, no + or spaces
 const TEXT = {
   en: {
     title: "Moving Sale",
-    lede: "We're moving from San Sebastián back to the US, so all of this needs a new home. Tap an item for more photos and details.",
+    lede: "I'm moving and sadly can't bring everything with me, so all of these things need a new home. Click an item for more photos and details. For local purchases or questions, message me on WhatsApp.",
     footer: "Prices are in euros. Message me on WhatsApp about anything here.",
     message: "Message me on WhatsApp",
     all: "All",
@@ -29,7 +29,7 @@ const TEXT = {
   },
   es: {
     title: "Venta por mudanza",
-    lede: "Nos mudamos de San Sebastián a Estados Unidos, así que todo esto necesita un nuevo hogar. Toca un artículo para ver más fotos y detalles.",
+    lede: "Me mudo y, por desgracia, no puedo llevarme todo, así que todas estas cosas necesitan un hogar nuevo. Haz clic en un artículo para ver más fotos y detalles. Para compras en persona o preguntas, escríbeme por WhatsApp.",
     footer: "Precios en euros. Escríbeme por WhatsApp para cualquier cosa.",
     message: "Escríbeme por WhatsApp",
     all: "Todo",
